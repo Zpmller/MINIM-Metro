@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+data/
+logs/
+*.npz
+*.npy
+*.zip
+*.tar.gz
+.DS_Store
+
+# Raw 1.3GB Zenodo archive and regenerable MiniLM feature caches exceed GitHub limits
+data_metro/raw/
+data_metro/processed/feature_cache/
+data_metro/smoke_processed/

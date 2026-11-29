@@ -1,0 +1,722 @@
+{
+  "9": {
+    "station_id": "9",
+    "line_id": "B",
+    "total_taps": 204,
+    "rarity_score": 0.06117781811540579,
+    "peak_ratio": 0.18137254901960784,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_1"
+  },
+  "42": {
+    "station_id": "42",
+    "line_id": "C",
+    "total_taps": 62,
+    "rarity_score": 0.2692730618734782,
+    "peak_ratio": 0.4032258064516129,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_7"
+  },
+  "4": {
+    "station_id": "4",
+    "line_id": "B",
+    "total_taps": 135,
+    "rarity_score": 0.13355237041669854,
+    "peak_ratio": 0.43703703703703706,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_0"
+  },
+  "43": {
+    "station_id": "43",
+    "line_id": "C",
+    "total_taps": 73,
+    "rarity_score": 0.24088968504445663,
+    "peak_ratio": 0.3972602739726027,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_7"
+  },
+  "10": {
+    "station_id": "10",
+    "line_id": "B",
+    "total_taps": 100,
+    "rarity_score": 0.1860286698198942,
+    "peak_ratio": 0.23,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_1"
+  },
+  "18": {
+    "station_id": "18",
+    "line_id": "B",
+    "total_taps": 37,
+    "rarity_score": 0.35843693912813346,
+    "peak_ratio": 0.40540540540540543,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_3"
+  },
+  "51": {
+    "station_id": "51",
+    "line_id": "C",
+    "total_taps": 59,
+    "rarity_score": 0.2778782098178876,
+    "peak_ratio": 0.06779661016949153,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_8"
+  },
+  "15": {
+    "station_id": "15",
+    "line_id": "B",
+    "total_taps": 289,
+    "rarity_score": 0.0,
+    "peak_ratio": 0.2629757785467128,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_2"
+  },
+  "73": {
+    "station_id": "73",
+    "line_id": "A",
+    "total_taps": 37,
+    "rarity_score": 0.35843693912813346,
+    "peak_ratio": 0.4594594594594595,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_12"
+  },
+  "46": {
+    "station_id": "46",
+    "line_id": "C",
+    "total_taps": 98,
+    "rarity_score": 0.1895561983479811,
+    "peak_ratio": 0.35714285714285715,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_7"
+  },
+  "30": {
+    "station_id": "30",
+    "line_id": "B",
+    "total_taps": 65,
+    "rarity_score": 0.26106830126795244,
+    "peak_ratio": 0.35384615384615387,
+    "func_type": "residential",
+    "zone_id": "Line_B_Zone_5"
+  },
+  "32": {
+    "station_id": "32",
+    "line_id": "B",
+    "total_taps": 64,
+    "rarity_score": 0.2637610336794759,
+    "peak_ratio": 0.375,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_5"
+  },
+  "29": {
+    "station_id": "29",
+    "line_id": "B",
+    "total_taps": 43,
+    "rarity_score": 0.33258040418792356,
+    "peak_ratio": 0.27906976744186046,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_4"
+  },
+  "33": {
+    "station_id": "33",
+    "line_id": "B",
+    "total_taps": 192,
+    "rarity_score": 0.0718164525158288,
+    "peak_ratio": 0.359375,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_5"
+  },
+  "44": {
+    "station_id": "44",
+    "line_id": "C",
+    "total_taps": 80,
+    "rarity_score": 0.22494859868020245,
+    "peak_ratio": 0.3625,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_7"
+  },
+  "8": {
+    "station_id": "8",
+    "line_id": "B",
+    "total_taps": 78,
+    "rarity_score": 0.22935809202671786,
+    "peak_ratio": 0.358974358974359,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_1"
+  },
+  "50": {
+    "station_id": "50",
+    "line_id": "C",
+    "total_taps": 130,
+    "rarity_score": 0.14015878121151482,
+    "peak_ratio": 0.35384615384615387,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_8"
+  },
+  "34": {
+    "station_id": "34",
+    "line_id": "C",
+    "total_taps": 59,
+    "rarity_score": 0.2778782098178876,
+    "peak_ratio": 0.5254237288135594,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_5"
+  },
+  "49": {
+    "station_id": "49",
+    "line_id": "C",
+    "total_taps": 31,
+    "rarity_score": 0.3887462629501093,
+    "peak_ratio": 0.3870967741935484,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_8"
+  },
+  "40": {
+    "station_id": "40",
+    "line_id": "C",
+    "total_taps": 56,
+    "rarity_score": 0.2869248362081622,
+    "peak_ratio": 0.4107142857142857,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_6"
+  },
+  "41": {
+    "station_id": "41",
+    "line_id": "C",
+    "total_taps": 22,
+    "rarity_score": 0.4469911699166874,
+    "peak_ratio": 0.4090909090909091,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_6"
+  },
+  "12": {
+    "station_id": "12",
+    "line_id": "B",
+    "total_taps": 67,
+    "rarity_score": 0.25580311782667675,
+    "peak_ratio": 0.31343283582089554,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_2"
+  },
+  "55": {
+    "station_id": "55",
+    "line_id": "C",
+    "total_taps": 46,
+    "rarity_score": 0.3209473613272765,
+    "peak_ratio": 0.34782608695652173,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_9"
+  },
+  "52": {
+    "station_id": "52",
+    "line_id": "C",
+    "total_taps": 42,
+    "rarity_score": 0.3366350780932468,
+    "peak_ratio": 0.47619047619047616,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_8"
+  },
+  "22": {
+    "station_id": "22",
+    "line_id": "B",
+    "total_taps": 61,
+    "rarity_score": 0.27209505082947016,
+    "peak_ratio": 0.29508196721311475,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_3"
+  },
+  "79": {
+    "station_id": "79",
+    "line_id": "A",
+    "total_taps": 40,
+    "rarity_score": 0.34503526314761246,
+    "peak_ratio": 0.25,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_A_Zone_13"
+  },
+  "16": {
+    "station_id": "16",
+    "line_id": "B",
+    "total_taps": 90,
+    "rarity_score": 0.20441724124505956,
+    "peak_ratio": 0.4,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_2"
+  },
+  "6": {
+    "station_id": "6",
+    "line_id": "B",
+    "total_taps": 39,
+    "rarity_score": 0.3493903127378588,
+    "peak_ratio": 0.3333333333333333,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_1"
+  },
+  "13": {
+    "station_id": "13",
+    "line_id": "B",
+    "total_taps": 36,
+    "rarity_score": 0.3631404324544347,
+    "peak_ratio": 0.4722222222222222,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_2"
+  },
+  "61": {
+    "station_id": "61",
+    "line_id": "C",
+    "total_taps": 26,
+    "rarity_score": 0.4187114490101519,
+    "peak_ratio": 0.2692307692307692,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_10"
+  },
+  "5": {
+    "station_id": "5",
+    "line_id": "B",
+    "total_taps": 137,
+    "rarity_score": 0.13097757217675976,
+    "peak_ratio": 0.29927007299270075,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_0"
+  },
+  "76": {
+    "station_id": "76",
+    "line_id": "A",
+    "total_taps": 18,
+    "rarity_score": 0.48068768653811167,
+    "peak_ratio": 0.3888888888888889,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_12"
+  },
+  "77": {
+    "station_id": "77",
+    "line_id": "A",
+    "total_taps": 82,
+    "rarity_score": 0.22064666474975625,
+    "peak_ratio": 0.2926829268292683,
+    "func_type": "hub",
+    "zone_id": "Line_A_Zone_12"
+  },
+  "64": {
+    "station_id": "64",
+    "line_id": "C",
+    "total_taps": 48,
+    "rarity_score": 0.31359752506675387,
+    "peak_ratio": 0.20833333333333334,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_10"
+  },
+  "68": {
+    "station_id": "68",
+    "line_id": "A",
+    "total_taps": 48,
+    "rarity_score": 0.31359752506675387,
+    "peak_ratio": 0.375,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_11"
+  },
+  "2": {
+    "station_id": "2",
+    "line_id": "B",
+    "total_taps": 63,
+    "rarity_score": 0.2664955155401312,
+    "peak_ratio": 0.5079365079365079,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_0"
+  },
+  "75": {
+    "station_id": "75",
+    "line_id": "A",
+    "total_taps": 24,
+    "rarity_score": 0.43228510993558655,
+    "peak_ratio": 0.7083333333333334,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_12"
+  },
+  "25": {
+    "station_id": "25",
+    "line_id": "B",
+    "total_taps": 113,
+    "rarity_score": 0.16467408879818402,
+    "peak_ratio": 0.3274336283185841,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_4"
+  },
+  "67": {
+    "station_id": "67",
+    "line_id": "A",
+    "total_taps": 66,
+    "rarity_score": 0.25841606261094807,
+    "peak_ratio": 0.2878787878787879,
+    "func_type": "residential",
+    "zone_id": "Line_A_Zone_11"
+  },
+  "0": {
+    "station_id": "0",
+    "line_id": "B",
+    "total_taps": 32,
+    "rarity_score": 0.38331904867793054,
+    "peak_ratio": 0.4375,
+    "func_type": "residential",
+    "zone_id": "Line_B_Zone_0"
+  },
+  "7": {
+    "station_id": "7",
+    "line_id": "B",
+    "total_taps": 76,
+    "rarity_score": 0.23388066154125675,
+    "peak_ratio": 0.32894736842105265,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_1"
+  },
+  "27": {
+    "station_id": "27",
+    "line_id": "B",
+    "total_taps": 215,
+    "rarity_score": 0.05195920678021737,
+    "peak_ratio": 0.3627906976744186,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_4"
+  },
+  "11": {
+    "station_id": "11",
+    "line_id": "B",
+    "total_taps": 75,
+    "rarity_score": 0.23618619171815536,
+    "peak_ratio": 0.21333333333333335,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_1"
+  },
+  "19": {
+    "station_id": "19",
+    "line_id": "B",
+    "total_taps": 29,
+    "rarity_score": 0.4001289572278657,
+    "peak_ratio": 0.3793103448275862,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_3"
+  },
+  "57": {
+    "station_id": "57",
+    "line_id": "C",
+    "total_taps": 75,
+    "rarity_score": 0.23618619171815536,
+    "peak_ratio": 0.4,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_9"
+  },
+  "69": {
+    "station_id": "69",
+    "line_id": "A",
+    "total_taps": 66,
+    "rarity_score": 0.25841606261094807,
+    "peak_ratio": 0.4090909090909091,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_11"
+  },
+  "56": {
+    "station_id": "56",
+    "line_id": "C",
+    "total_taps": 82,
+    "rarity_score": 0.22064666474975625,
+    "peak_ratio": 0.32926829268292684,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_9"
+  },
+  "3": {
+    "station_id": "3",
+    "line_id": "B",
+    "total_taps": 19,
+    "rarity_score": 0.471641060147837,
+    "peak_ratio": 0.47368421052631576,
+    "func_type": "residential",
+    "zone_id": "Line_B_Zone_0"
+  },
+  "66": {
+    "station_id": "66",
+    "line_id": "C",
+    "total_taps": 68,
+    "rarity_score": 0.25322831958673797,
+    "peak_ratio": 0.16176470588235295,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_11"
+  },
+  "65": {
+    "station_id": "65",
+    "line_id": "C",
+    "total_taps": 33,
+    "rarity_score": 0.37805386523665496,
+    "peak_ratio": 0.5757575757575758,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_10"
+  },
+  "24": {
+    "station_id": "24",
+    "line_id": "B",
+    "total_taps": 115,
+    "rarity_score": 0.16160669762222857,
+    "peak_ratio": 0.33043478260869563,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_4"
+  },
+  "23": {
+    "station_id": "23",
+    "line_id": "B",
+    "total_taps": 53,
+    "rarity_score": 0.2964607016001737,
+    "peak_ratio": 0.32075471698113206,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_3"
+  },
+  "21": {
+    "station_id": "21",
+    "line_id": "B",
+    "total_taps": 19,
+    "rarity_score": 0.471641060147837,
+    "peak_ratio": 0.631578947368421,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_3"
+  },
+  "45": {
+    "station_id": "45",
+    "line_id": "C",
+    "total_taps": 48,
+    "rarity_score": 0.31359752506675387,
+    "peak_ratio": 0.3541666666666667,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_7"
+  },
+  "47": {
+    "station_id": "47",
+    "line_id": "C",
+    "total_taps": 45,
+    "rarity_score": 0.3247404225067092,
+    "peak_ratio": 0.26666666666666666,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_7"
+  },
+  "48": {
+    "station_id": "48",
+    "line_id": "C",
+    "total_taps": 28,
+    "rarity_score": 0.4061081924421849,
+    "peak_ratio": 0.25,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_8"
+  },
+  "35": {
+    "station_id": "35",
+    "line_id": "C",
+    "total_taps": 40,
+    "rarity_score": 0.34503526314761246,
+    "peak_ratio": 0.45,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_5"
+  },
+  "36": {
+    "station_id": "36",
+    "line_id": "C",
+    "total_taps": 16,
+    "rarity_score": 0.5003046126466331,
+    "peak_ratio": 0.4375,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_6"
+  },
+  "39": {
+    "station_id": "39",
+    "line_id": "C",
+    "total_taps": 52,
+    "rarity_score": 0.2997574433247471,
+    "peak_ratio": 0.3269230769230769,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_6"
+  },
+  "1": {
+    "station_id": "1",
+    "line_id": "B",
+    "total_taps": 8,
+    "rarity_score": 0.6124742993401012,
+    "peak_ratio": 0.0,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_0"
+  },
+  "20": {
+    "station_id": "20",
+    "line_id": "B",
+    "total_taps": 56,
+    "rarity_score": 0.2869248362081622,
+    "peak_ratio": 0.25,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_B_Zone_3"
+  },
+  "26": {
+    "station_id": "26",
+    "line_id": "B",
+    "total_taps": 44,
+    "rarity_score": 0.32861685430789456,
+    "peak_ratio": 0.3409090909090909,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_4"
+  },
+  "63": {
+    "station_id": "63",
+    "line_id": "C",
+    "total_taps": 53,
+    "rarity_score": 0.2964607016001737,
+    "peak_ratio": 0.49056603773584906,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_10"
+  },
+  "62": {
+    "station_id": "62",
+    "line_id": "C",
+    "total_taps": 47,
+    "rarity_score": 0.31723416003013805,
+    "peak_ratio": 0.40425531914893614,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_10"
+  },
+  "70": {
+    "station_id": "70",
+    "line_id": "A",
+    "total_taps": 32,
+    "rarity_score": 0.38331904867793054,
+    "peak_ratio": 0.53125,
+    "func_type": "residential",
+    "zone_id": "Line_A_Zone_11"
+  },
+  "37": {
+    "station_id": "37",
+    "line_id": "C",
+    "total_taps": 47,
+    "rarity_score": 0.31723416003013805,
+    "peak_ratio": 0.3829787234042553,
+    "func_type": "residential",
+    "zone_id": "Line_C_Zone_6"
+  },
+  "53": {
+    "station_id": "53",
+    "line_id": "C",
+    "total_taps": 21,
+    "rarity_score": 0.45483115159790166,
+    "peak_ratio": 0.42857142857142855,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_8"
+  },
+  "60": {
+    "station_id": "60",
+    "line_id": "C",
+    "total_taps": 30,
+    "rarity_score": 0.3943457982394484,
+    "peak_ratio": 0.4666666666666667,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_10"
+  },
+  "72": {
+    "station_id": "72",
+    "line_id": "A",
+    "total_taps": 32,
+    "rarity_score": 0.38331904867793054,
+    "peak_ratio": 0.5625,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_12"
+  },
+  "58": {
+    "station_id": "58",
+    "line_id": "C",
+    "total_taps": 23,
+    "rarity_score": 0.43948490744011615,
+    "peak_ratio": 0.4782608695652174,
+    "func_type": "cbd_work",
+    "zone_id": "Line_C_Zone_9"
+  },
+  "38": {
+    "station_id": "38",
+    "line_id": "C",
+    "total_taps": 44,
+    "rarity_score": 0.32861685430789456,
+    "peak_ratio": 0.4090909090909091,
+    "func_type": "hub",
+    "zone_id": "Line_C_Zone_6"
+  },
+  "59": {
+    "station_id": "59",
+    "line_id": "C",
+    "total_taps": 50,
+    "rarity_score": 0.30654176231668373,
+    "peak_ratio": 0.24,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_C_Zone_9"
+  },
+  "14": {
+    "station_id": "14",
+    "line_id": "B",
+    "total_taps": 36,
+    "rarity_score": 0.3631404324544347,
+    "peak_ratio": 0.3055555555555556,
+    "func_type": "residential",
+    "zone_id": "Line_B_Zone_2"
+  },
+  "78": {
+    "station_id": "78",
+    "line_id": "A",
+    "total_taps": 65,
+    "rarity_score": 0.26106830126795244,
+    "peak_ratio": 0.38461538461538464,
+    "func_type": "cbd_work",
+    "zone_id": "Line_A_Zone_13"
+  },
+  "71": {
+    "station_id": "71",
+    "line_id": "A",
+    "total_taps": 20,
+    "rarity_score": 0.46303591220342755,
+    "peak_ratio": 0.5,
+    "func_type": "residential",
+    "zone_id": "Line_A_Zone_11"
+  },
+  "31": {
+    "station_id": "31",
+    "line_id": "B",
+    "total_taps": 105,
+    "rarity_score": 0.17750669591476897,
+    "peak_ratio": 0.45714285714285713,
+    "func_type": "hub",
+    "zone_id": "Line_B_Zone_5"
+  },
+  "74": {
+    "station_id": "74",
+    "line_id": "A",
+    "total_taps": 48,
+    "rarity_score": 0.31359752506675387,
+    "peak_ratio": 0.16666666666666666,
+    "func_type": "leisure_medical",
+    "zone_id": "Line_A_Zone_12"
+  },
+  "80": {
+    "station_id": "80",
+    "line_id": "A",
+    "total_taps": 42,
+    "rarity_score": 0.3366350780932468,
+    "peak_ratio": 0.47619047619047616,
+    "func_type": "residential",
+    "zone_id": "Line_A_Zone_13"
+  },
+  "17": {
+    "station_id": "17",
+    "line_id": "B",
+    "total_taps": 44,
+    "rarity_score": 0.32861685430789456,
+    "peak_ratio": 0.3409090909090909,
+    "func_type": "cbd_work",
+    "zone_id": "Line_B_Zone_2"
+  },
+  "28": {
+    "station_id": "28",
+    "line_id": "B",
+    "total_taps": 33,
+    "rarity_score": 0.37805386523665496,
+    "peak_ratio": 0.3333333333333333,
+    "func_type": "residential",
+    "zone_id": "Line_B_Zone_4"
+  }
+}

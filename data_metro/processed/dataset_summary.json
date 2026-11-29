@@ -1,0 +1,15 @@
+{
+  "total_records": 7000,
+  "total_users": 800,
+  "train_users": 560,
+  "val_users": 120,
+  "test_users": 120,
+  "total_variants": 1600,
+  "split_variants": {
+    "train": 1120,
+    "val": 240,
+    "test": 240
+  },
+  "entry_status": 1,
+  "num_stations": 80
+}
